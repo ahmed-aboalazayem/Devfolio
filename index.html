@@ -19,14 +19,23 @@
                 <a class="navbar-brand fs-4 fw-bold" href="#page-top"
                     >DevFolio</a
                 >
-                <button
-                    class="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#navbarResponsive"
-                >
-                    <i class="fas fa-bars text-white"></i>
-                </button>
+                <div class="d-flex align-items-center ms-auto order-lg-last">
+                    <button
+                        id="themeToggle"
+                        class="btn nav-link border-0 p-0 me-3 me-lg-0 ms-lg-3"
+                        aria-label="Toggle Dark Mode"
+                    >
+                        <i class="fas fa-moon fs-5 mt-1"></i>
+                    </button>
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarResponsive"
+                    >
+                        <i class="fas fa-bars text-white"></i>
+                    </button>
+                </div>
                 <div class="collapse navbar-collapse" id="navbarResponsive">
                     <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
                         <li class="nav-item">
@@ -116,15 +125,7 @@
                         <li class="nav-item">
                             <a class="nav-link" href="#contact">Contact</a>
                         </li>
-                        <li class="nav-item d-flex align-items-center ms-lg-3">
-                            <button
-                                id="themeToggle"
-                                class="btn nav-link border-0 p-0"
-                                aria-label="Toggle Dark Mode"
-                            >
-                                <i class="fas fa-moon fs-5 mt-1"></i>
-                            </button>
-                        </li>
+                        <!-- Theme toggle moved to header -->
                     </ul>
                 </div>
             </div>
